@@ -1,9 +1,0 @@
-{
-  "name": "UNO Mobile Multiplayer",
-  "short_name": "UNO",
-  "start_url": "/",
-  "display": "fullscreen",
-  "orientation": "landscape",
-  "background_color": "#140b06",
-  "theme_color": "#140b06"
-}
